@@ -716,6 +716,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Dribbble](https://dribbble.com) | [@dribbble](https://twitter.com/dribbble) | - | - |
 | [Sortfolio](https://sortfolio.com) | [@Sortfolio](https://twitter.com/Sortfolio) | - | - |
 | [Behance](https://www.behance.net) | [@Behance](https://twitter.com/Behance) | - | - |
+| [Mint Modeler](https://mint.gg/free-ai-3d-model-generator) | - | Free CC0 library / Credits | AI 3D GLB model generator, hosted remote 3D MCP server, REST API, and 8,500+ free CC0 1.0 3D models |
 
 ## Notes
 

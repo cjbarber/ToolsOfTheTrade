@@ -729,7 +729,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Etherpad](https://etherpad.org/) | [@EtherpadOrg](https://twitter.com/EtherpadOrg) | - | - |
 | [Kami](https://www.kamiapp.com/) | [@usekamiapp](https://twitter.com/usekamiapp) | - | View, edit, annotate, and collaborate on documents on your browser |
 | [OneNote](https://www.onenote.com/) | [@msonenote](https://twitter.com/msonenote) | Free | The digital note-taking app for your devices |
-| [Taskade](https://www.taskade.com) | [@taskade](https://twitter.com/taskade) | Free | Real-time collaborative notes, checklists, and outlines for teams. |
+| [Taskade](https://www.taskade.com) | [@taskade](https://twitter.com/taskade) | Free, from $10/mo | Real-time collaborative notes, outlines and projects for teams, with AI agents and automations. `Hosted` |
 | [Dynalist](https://dynalist.io/) | [@dynalisthq](https://twitter.com/dynalisthq) | Free - $8/mo | Outliner, note-taking app, checklists. |
 | [Notion](https://www.notion.so/) | [@notionhq](https://twitter.com/notionhq) | Free - $10/user/mo | All-in-one workspace for notes, docs and project tracking. `Hosted` |
 | [Inkdrop](https://inkdrop.app/) | [@inkdrop_app](https://twitter.com/inkdrop_app) | $4.99/mo | The Note-Taking App for Markdown Lovers. |

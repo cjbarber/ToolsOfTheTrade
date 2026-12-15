@@ -493,6 +493,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Close](https://close.com) | [@closeio](https://twitter.com/closeio) | - | Sales CRM with built-in calling, email and SMS. `Hosted` |
 | [Streak](https://www.streak.com) | [@streak](https://twitter.com/streak) | - | CRM and pipelines inside Gmail. `Hosted` |
 | [Pipedrive](https://www.pipedrive.com) | [@pipedrive](https://twitter.com/pipedrive) | - | Sales pipeline CRM for tracking deals and activities. `Hosted` |
+| [Autotouch](https://www.autotouch.ai) | - | Paid (live demo + 50 trial credits) | Sales engagement platform for B2B account research, verified contact enrichment, multichannel email/LinkedIn sequences, and parallel-dialer calling with rep approval before messages go out. `Hosted` |
 
 ## Social Media Marketing
 

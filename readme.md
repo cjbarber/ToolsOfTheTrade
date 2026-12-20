@@ -725,6 +725,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Evernote](https://evernote.com/) | [@evernote](https://twitter.com/evernote) | - | - |
 | [Google Keep](https://www.google.com/keep/) | - | - | - |
 | [Workflowy](https://workflowy.com/) | [@WorkFlowy](https://twitter.com/workflowy) | - | - |
+| [ReMynd](https://remyndai.com/) | - | Freemium | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. |
 | [Quip](https://quip.com/) | [@quip](https://twitter.com/quip) | - | - |
 | [Etherpad](https://etherpad.org/) | [@EtherpadOrg](https://twitter.com/EtherpadOrg) | - | - |
 | [Kami](https://www.kamiapp.com/) | [@usekamiapp](https://twitter.com/usekamiapp) | - | View, edit, annotate, and collaborate on documents on your browser |

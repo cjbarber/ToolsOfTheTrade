@@ -694,6 +694,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Authy](https://authy.com/) | [@Authy](https://twitter.com/Authy) | - | - |
 | [Hotspot Shield](https://www.hotspotshield.com/) | [@HotspotShield](https://twitter.com/hotspotshield) | - | - |
 | [Betterleaks](https://github.com/betterleaks/betterleaks) | - | Free | Finds leaked secrets such as passwords, API keys and tokens in Git repositories and files. Successor to Gitleaks, by the same author. `Self-hosted` |
+| [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) | [@NyxSynth](https://x.com/NyxSynth) | Free | Zero-dependency Python 3.12 MCP server and HTTP 402 AI agent wallet enforcing hard spend caps, recipient allowlists, SQLite WAL crash-safe reservations, and a 1-call kill-switch. `Self-hosted` |
 
 ## Shipping
 

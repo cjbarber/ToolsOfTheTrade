@@ -401,6 +401,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Site24x7](https://www.site24x7.com) | [@site24x7](https://twitter.com/Site24x7) | $9/mo starter - $225/enterprise | Website, server and application monitoring. `Hosted` |
 | [Uptime Robot](https://uptimerobot.com) | [@uptimerobot](https://twitter.com/uptimerobot) | - | Free basic HTTP/HTTPS website monitoring |
 | [BinaryCanary](https://www.binarycanary.com) | - | - | - |
+| [Mothlight](https://github.com/k1yr5/mothlight) | - | Free (MIT) | Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing. `Self-hosted` |
 
 ## Customer Support/Help Desks
 

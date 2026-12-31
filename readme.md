@@ -603,6 +603,7 @@ It's on GitHub for a reason! Please submit pull requests.
 | [Wave](https://www.waveapps.com) | [@WaveHQ](https://twitter.com/WaveHQ) | Free (payments and payroll fees extra) | Free accounting and invoicing for small businesses. `Hosted` |
 | [Invoice Ninja](https://www.invoiceninja.com) | [@invoiceninja](https://twitter.com/invoiceninja) | Free self-hosted, paid hosted plans | Open source invoicing and billing app. `Self-hosted` |
 | [Bonsai](https://www.hellobonsai.com/) | [@bonsaiinc](https://twitter.com/bonsaiinc) | Free, $19, $29 | Online invoicing, proposals, contracts and expense tracking for freelancers and agencies. `Hosted` |
+| [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) | - | Free / $19.99 one-time | Client-side EU and UK VAT invoice auditor and bulk ZIP/CSV exporter for Amazon Seller Central, QuickBooks, Xero, FreeAgent, and DATEV. `Hosted` |
 
 ## Privacy Policy, Terms & Conditions, Legal Documents
 
